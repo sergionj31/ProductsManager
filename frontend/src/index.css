@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+    @apply m-3;
+    background-color: rgb(26, 25, 25);
+    color: white;
+}
